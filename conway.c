@@ -18,7 +18,6 @@ void rule4(int row,int col);
 void chck_rules123(int row,int col);*/
 
 //sample world example from external source
-#include <stdlib.h>
 
 // Seed helpers
 void seed_block(int y, int x, unsigned char (*array)[COL_COUNT]) {
@@ -88,12 +87,12 @@ void seed_world(unsigned char (*array)[COL_COUNT]) {
 //testcases
 void beehive(int x,int y,unsigned char(*array)[COL_COUNT])
 {
-array[y+1][x] = 1;
-array[y+1][x+1] = 1;
-array[y][x+2] = 1;
-array[y+1][x+3] = 1;
-array[y+2][x+1] = 1;
-array[y+2][x+2] = 1;
+	array[y+1][x]=1;
+	array[y+1][x+1]=1;
+	array[y][x+2]=1;
+	array[y+1][x+3]=1;
+	array[y+2][x+1]=1;
+	array[y+2][x+2]=1;
 }
 void glider(int x,int y,unsigned char(*array)[COL_COUNT])
 {
@@ -106,13 +105,13 @@ void glider(int x,int y,unsigned char(*array)[COL_COUNT])
 }
 void loaf(int x, int y,unsigned char(*array)[COL_COUNT])
 {
-array[y][x+1] = 1;
-array[y+1][x] = 1;
-array[y+1][x+2] = 1;
-array[y+2][x+1] = 1;
-array[y+2][x+3] = 1;
-array[y+3][x+2] = 1;
-array[y+3][x+3] = 1;
+	array[y][x+1]=1;
+	array[y+1][x]=1;
+	array[y+1][x+2]=1;
+	array[y+2][x+1]=1;
+	array[y+2][x+3]=1;
+	array[y+3][x+2]=1;
+	array[y+3][x+3]=1;
 
 }
 void spaceships(int x, int y,unsigned char(*array)[COL_COUNT])
@@ -236,12 +235,12 @@ int main()
 
 	reset(array1);
 	reset(array2);
-//	seed_world(array1);
+	seed_world(array1);
 	current=array1;
 	new=array2;
 //	array1[15][1]=1;array1[16][1]=1;array1[17][1]=1;
 //	seed_glider(50,15,current);
-	spaceships(50,15,current);
+//	spaceships(50,15,current);
 //	loaf(50,15,current);
 //	beehive(50,15,current);
 	display(array1);
