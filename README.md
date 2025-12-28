@@ -9,5 +9,10 @@ the code is pretty straighforward and no effeciency improving techniques are use
 build and run
 gcc conway.c -lncurses -O2 -Wall -Wextra -o conway
 ./conway
+ 
+or run
+
+make
+./conway
 
 ensure that ncurses are installed
